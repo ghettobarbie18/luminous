@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Demonetta - Blood Moon</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jim+Nightshade&display=swap" rel="stylesheet">
+
+<style>
+/* HIDE CHECKBOX */
+#etta-toggle {
+    display: none !important;
+}
+
+/* MAIN TABLE */
+.etta-table {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    margin: 30px auto;
+    overflow: hidden;
+    background: #190505;
+    border: 2px solid #650c12;
+    box-shadow: 0 0 25px #650c1266;
+    isolation: isolate;
+}
+
+/* IMAGE */
+.etta-image {
+    position: absolute;
+    inset: 0;
+    display: block;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.etta-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: 1s ease;
+    filter: brightness(.85) saturate(.85);
+}
+
+.etta-table:hover .etta-image img,
+#etta-toggle:checked + .etta-table .etta-image img {
+    filter: brightness(.45) saturate(.7);
+    transform: scale(1.04);
+}
+
+/* TOP TITLE */
+.etta-title {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    pointer-events: none;
+    color: #f1c5c5;
+    text-shadow: 0 0 12px #9e101b, 0 2px 5px #000;
+}
+
+.etta-title span {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 42px;
+    letter-spacing: 12px;
+}
+
+.etta-title small {
+    display: block;
+    margin-top: 5px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    letter-spacing: 6px;
+    text-shadow: 2px 6px 2px #830000;
+    color: #E00000;
+}
+
+/* TEXTBOX */
+.etta-info {
+    position: absolute;
+    z-index: 4;
+    left: 50%;
+    top: 50px;
+    transform: translate(-50%, 25px);
+    width: 78%;
+    height: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: auto;
+    background: linear-gradient(
+        135deg,
+        rgba(30, 3, 5, .94),
+        rgba(83, 7, 13, .88),
+        rgba(25, 3, 5, .96)
+    );
+    border: 1px solid #a52a32;
+    box-shadow: 0 0 25px #a0000066;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .7s ease,
+                transform .7s ease,
+                visibility .7s;
+}
+
+/* HOVER REVEAL */
+.etta-table:hover .etta-info,
+
+/* CLICK TO KEEP OPEN */
+#etta-toggle:checked + .etta-table .etta-info {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+/* TEXT CONTENT */
+.etta-info-inner {
+    text-align: justify;
+    color: #d9baba;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.etta-info-inner h2 {
+    margin: 0;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #e5a1a1;
+    text-shadow: 0 0 8px #a00000;
+}
+
+.etta-divider {
+    width: 65%;
+    height: 1px;
+    margin: 15px auto;
+    text-align: justify;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #c34b53,
+        transparent
+    );
+}
+
+.etta-info-inner p {
+    margin: 12px 0;
+}
+
+.etta-signature {
+    margin-top: 15px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #d65a63;
+}
+
+.etta-speech {
+    font-family: "Jim Nightshade", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    color: #FF0000;
+}
+
+/* SCROLLBAR */
+.etta-info::-webkit-scrollbar {
+    width: 3px;
+}
+
+.etta-info::-webkit-scrollbar-thumb {
+    background: #8d252d;
+}
+
+.etta-info::-webkit-scrollbar-track {
+    background: #210608;
+}
+</style>
+</head>
+
+<body>
+
+<input type="checkbox" id="valak-toggle">
+
+<div class="etta-table">
+
+    <label for="etta-toggle" class="etta-image">
+        <img src="https://i.imgur.com/EDvNpla.png">
+    </label>
+
+    <div class="etta-title">
+        <span>DEMONETTA</span>
+        <small>scared of me, you flinch, i don't need your inches</small>
+    </div>
+
+    <div class="etta-info">
+        <div class="etta-info-inner">
+
+            <h2>I BURN BRIDGES QUICK</h2>
+
+            <div class="etta-divider"></div>
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Occaecat ad praesentium in velit dolorum vel. Quibusdam nobis facilis dolor minim quibusdam dolores voluptate quibusdam qui. Elit nam laborum culpa ducimus laboris eu.
+<p>
+Omnis qui minus quas in cumque veniam irure fugiat fugiat. Qui deserunt vel id aliqua excepturi deserunt qui irure id ex esse. Deserunt rerum consequat et est facilis et. Et placeat dolor odio et facilis fuga ut qui odio velit. Laborum sit dolore atque duis deleniti.
+<p>
+Sint qui soluta illum ducimus placeat at culpa et deserunt temporibus commodo. Eiusmod id dignissimos et eligendi distinctio. Vero est mollitia non labore eu et provident autem minus est est. Cupiditate et qui incididunt fuga corrupti rerum facere dolores laborum. Culpa atque et occaecat quod duis aliquip et maxime quis.
+            <center><div class="etta-speech">"my words are like teeth carved into flesh"</div></center>
+            <div class="etta-signature">
+                — DEMONETTA —
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
